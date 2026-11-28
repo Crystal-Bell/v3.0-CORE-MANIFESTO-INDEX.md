@@ -1,0 +1,1 @@
+# v3.0-CORE-MANIFESTO-INDEX.md
