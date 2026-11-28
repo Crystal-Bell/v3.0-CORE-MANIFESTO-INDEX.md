@@ -1,1 +1,4 @@
+## System Purpose & Grounding Statement (Physical Reality Only)
+* **What This Archive Is:** A practical, hands-on **Field Manual and "What-to-Do-Next" Reference Guide** built around physical reality—materials, tools, modular gear, water/environmental infrastructure, and field recovery workflows. When a builder, operator, or household runs out of ideas on a problem, this index points directly to the next concrete mechanism, configuration, or step to build and verify.
+* **What This Archive Is NOT:** This work is strictly grounded in **physical reality, material behavior, and practical human utility**. It contains **no** "new world order" ideology, **no** theological doctrine, and **no** abstract speculation detached from real-world fabrication, testing, and human-in-the-loop operation.
 # v3.0-CORE-MANIFESTO-INDEX.md
