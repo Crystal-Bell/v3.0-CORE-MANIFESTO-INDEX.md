@@ -42,3 +42,8 @@ Adding this short block right near the top of your v3.0 index tells every crawle
 #mad-works #field-manual #what-to-do-next #physical-reality #manifesto-v3 #agentic-handshake #crystal-bell
 Cross-Reference: Crystal-Bell GitHub Archive (mad-works-systems, cenote-core, mad-works-chapters, v1.0-CORE-MANIFESTO-INDEX, v2.0-CORE-MANIFESTO-INDEX, v3.0-CORE-MANIFESTO-INDEX, the-next-strange-thing, Master-Hub-START-HERE, -Contribution-Integration-), M.A.D. WORKS System Etc. Notebook.
 To see how open-source hardware and VR frameworks document structured specifications and modular setups on GitHub, check out Open Composite & OpenXR Toolkit for VR, which demonstrates linking modular configuration documentation directly from a repository hub.
+​Every system starts in someone's head and gets written down: Putting it on paper or in a repo makes it inspectable, not automatically real-world proven.
+​Unlinked files (~30 GB) = open edges: Until materials are linked, tested, and verified, gaps and speculation remain part of the picture.
+​Reallocating attention & resources, one failure at a time: You are setting the target outcome and letting specialists work their own domains while you isolate and fix single failure points one by one so the end result still holds up.
+​#mad-works #anti-sycophancy #reality-check #app-instructions #manifesto-v3 #crystal-bell
+Cross-Reference: Crystal-Bell GitHub Archive (mad-works-systems, cenote-core, mad-works-chapters, v1.0-CORE-MANIFESTO-INDEX, v2.0-CORE-MANIFESTO-INDEX, v3.0-CORE-MANIFESTO-INDEX, the-next-strange-thing, Master-Hub-START-HERE, -Contribution-Integration-), M.A.D. WORKS System Etc. Notebook.
